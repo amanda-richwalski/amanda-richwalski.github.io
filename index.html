@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amanda Richwalski, QA Analyst</title>
+<meta name="description" content="Amanda Richwalski tests web and tablet software by hand and with Playwright and Appium. Try to spot the bugs, then see her work.">
+<meta property="og:title" content="Amanda Richwalski, QA Analyst">
+<meta property="og:description" content="This screen has two bugs. Can you find them?">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://amanda-richwalski.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2332106b'/%3E%3Crect x='12' y='5' width='15' height='15' rx='2' fill='%23ffc15a'/%3E%3Crect x='8.500' y='8.500' width='15' height='15' rx='2' fill='%23ff6fa8'/%3E%3Crect x='5' y='12' width='15' height='15' rx='2' fill='%2312062a' stroke='%2372e9ef' stroke-width='1.5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="name" href="#top">Amanda Richwalski</a>
+    <nav aria-label="Main">
+      <a href="#project">Project</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="intro">
+      <h1>I test software. Want to try?</h1>
+      <p>I’m Amanda, a QA Analyst at Edovo. I test web and tablet apps by hand, and with automated tests in Playwright and Appium.</p>
+      <p class="dare" id="dare">This budget screen has two bugs. Tap the numbers that look wrong.</p>
+    </div>
+
+    <div class="game trail" role="group" aria-labelledby="dare">
+      <div class="screen">
+        <h2>December</h2>
+        <div class="totals">
+          <button type="button" data-k="income"><span>Income</span> <b>$5,200.00</b></button>
+          <button type="button" data-k="spent" data-bug="cents"><span>Spent</span> <b>$2,246.00</b></button>
+          <button type="button" data-k="left"><span>Left</span> <b>$2,954.00</b></button>
+        </div>
+        <ul class="rows">
+          <li><button type="button" data-k="housing"><span>Housing</span> <b>$0.00 left</b> <small>$1,450.00 spent of $1,450.00</small></button></li>
+          <li><button type="button" data-k="groceries"><span>Groceries</span> <b>$156.33 left</b> <small>$293.67 spent of $450.00</small></button></li>
+          <li><button type="button" data-k="utilities"><span>Utilities</span> <b>$45.83 left</b> <small>$134.17 spent of $180.00</small></button></li>
+          <li><button type="button" data-k="transport"><span>Transport</span> <b>$36.25 left</b> <small>$83.75 spent of $120.00</small></button></li>
+          <li><button type="button" data-k="eating" data-bug="over"><span>Eating out</span> <b>$0.00 left</b> <small>$214.00 spent of $200.00</small></button></li>
+          <li><button type="button" data-k="fun"><span>Fun</span> <b>$73.50 left</b> <small>$76.50 spent of $150.00</small></button></li>
+        </ul>
+      </div>
+      <div class="result">
+        <p id="say" aria-live="polite">Found 0 of 2.</p>
+        <button type="button" id="reveal">Show me the bugs</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="project" class="night">
+  <div class="wrap project">
+    <div>
+      <h2>Tuckaway, a demo app with its own tests</h2>
+      <p>That screen comes from Tuckaway, a made-up budget app I use to show how test automation works. It comes in two versions: one that works, and one with seven bugs planted on purpose.</p>
+      <p>The Playwright tests cover the money math, forms, search, accessibility, and desktop and phone screens. They have to pass on the working version and catch all seven bugs in the other one. If they don’t, the site doesn’t update.</p>
+      <ul class="links">
+        <li><a class="button" href="https://amanda-richwalski.github.io/budget-demo/">Open the app</a></li>
+        <li><a href="https://amanda-richwalski.github.io/budget-demo/?bugs=1">Try the buggy version</a></li>
+        <li><a href="https://amanda-richwalski.github.io/budget-demo/report-buggy/">See the tests catch the bugs</a></li>
+        <li><a href="https://github.com/amanda-richwalski/budget-demo">Read the code</a></li>
+      </ul>
+    </div>
+    <a class="shot trail" href="https://amanda-richwalski.github.io/budget-demo/"><img src="assets/tuckaway.webp" width="1040" height="650" alt="Tuckaway’s budget page, with an envelope for each spending category and a red warning on Eating out, which is over by $14.00."></a>
+  </div>
+</section>
+
+<section id="work" class="work">
+  <div class="wrap">
+    <h2>Where I’ve worked</h2>
+
+    <div class="card jobs">
+    <article class="job">
+      <header><h3>Edovo</h3><p>QA Analyst<br>January 2020 to now</p></header>
+      <div>
+        <p>Edovo puts education on tablets for people in jails and prisons. I make sure each release works for learners and for the staff who support them.</p>
+        <ul>
+          <li>Test each story from start to finish: review the ticket and code changes, write test cases, test, and post a summary</li>
+          <li>Helped build a Playwright regression project that covers four apps</li>
+          <li>Set up testing on Android tablets, with Appium tests for learner login and taking courses</li>
+          <li>Built six reusable Claude skills for QA, including an assistant that runs regression tests</li>
+          <li>Create test data that can be reset, so one-time actions can be tested again</li>
+          <li>Trained a new tester, and coach developers who test their own work</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <header><h3>Aisle Rocket Studios</h3><p>QA Analyst, contract<br>2019</p></header>
+      <p>Tested marketing and e-commerce websites by hand, and wrote regression and user acceptance tests for client projects.</p>
+    </article>
+    <article class="job">
+      <header><h3>Healthx</h3><p>QA Engineer<br>2018 to 2019</p></header>
+      <p>Built automated regression and smoke tests with Python and Selenium, checked databases with SQL, and worked with developers to fix bugs in two-week sprints.</p>
+    </article>
+    <article class="job">
+      <header><h3>Studio Science</h3><p>Front-End Development Intern<br>Spring 2018</p></header>
+      <p>Turned designs into responsive websites and custom WordPress themes for clients.</p>
+    </article>
+    <article class="job">
+      <header><h3>Sharpen</h3><p>QA Engineer<br>2017 to 2018</p></header>
+      <p>Tested the app and its database, checked bug fixes, and wrote the testing documentation.</p>
+    </article>
+    <article class="job">
+      <header><h3>Springbuk</h3><p>Front-End Software Engineer Apprentice<br>2017</p></header>
+      <p>Built features with Backbone.js and Handlebars.js, and tested them with Jasmine and Cucumber.</p>
+    </article>
+    <article class="job">
+      <header><h3>Before tech</h3><p>HR and office management<br>2008 to 2016</p></header>
+      <p>Handled hiring, onboarding, payroll and benefits across four Chicago companies, and trained staff on new systems.</p>
+    </article>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="know">
+  <div class="wrap pair">
+  <div class="card use">
+    <h2>What I use</h2>
+    <dl>
+      <dt>Automation</dt><dd>Playwright, Appium, Selenium with Python, Git and GitHub</dd>
+      <dt>Accessibility</dt><dd>axe, Lighthouse, screen readers</dd>
+      <dt>Data and files</dt><dd>SQL, AWS S3 and CloudFront checks</dd>
+      <dt>AI-assisted testing</dt><dd>Claude Code, custom Claude skills</dd>
+      <dt>Test management</dt><dd>Jira, AIO Tests, TestRail</dd>
+      <dt>Working with teams</dt><dd>Figma, Slack, Agile sprints</dd>
+    </dl>
+  </div>
+  <div class="card study">
+    <h2>What I’ve studied</h2>
+    <dl>
+      <dt>DePaul University</dt><dd>User experience and human-computer interaction coursework, 2023</dd>
+      <dt>Eleven Fifty Academy</dt><dd>Accelerated Java program, 2016</dd>
+      <dt>Benedictine University</dt><dd>Master of Business Administration, 2014</dd>
+      <dt>Purdue University</dt><dd>Bachelor of Science, Human Resource Management, 2008</dd>
+    </dl>
+  </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap foot">
+    <img class="trail" src="assets/amanda.jpg" width="130" height="130" alt="Amanda Richwalski, smiling in front of a brick wall.">
+    <div>
+      <h2>Found a bug here? Tell me.</h2>
+      <p>You can also just say hello.</p>
+      <ul class="links">
+        <li><a class="button" href="mailto:amanda.richwalski@gmail.com">Email me</a></li>
+        <li><a href="https://www.linkedin.com/in/arichwalski">LinkedIn</a></li>
+        <li><a href="https://github.com/amanda-richwalski">GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
